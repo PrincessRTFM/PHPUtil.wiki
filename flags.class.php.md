@@ -31,9 +31,8 @@ if ($flags->nonexistantFlag) {
 /* Object method access */
 $flags->newFlag(true);
 $flags->foobar(false);
-// Without a value, the flag is flipped
-$flags->myFlagName();
-// There is no way to retrieve the value of a flag with this method at present
+// Without a value, the value is retrieved
+$flag = $flags->myFlagName();
 
 /* Array index access */
 $flags['this allows spaces in flag names'] = true;
